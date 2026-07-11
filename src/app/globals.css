@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * ────────────────────────────────────────────────────────────────
+ * DESIGN TOKENS — Kaaru
+ * A calm editorial luxury palette: warm white #FAF9F6, charcoal
+ * #1F1F1F, antique gold #B08D57, walnut brown #5A4632.
+ * Rebrand the whole template by editing these values.
+ * ────────────────────────────────────────────────────────────────
+ */
+@layer base {
+  :root {
+    /* Surfaces — warm white #FAF9F6 */
+    --background: 45 27% 97%;
+    --foreground: 0 0% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 12%;
+
+    /* Brand — charcoal #1F1F1F (primary actions & headings) */
+    --primary: 0 0% 12%;
+    --primary-foreground: 45 27% 97%;
+
+    /* Antique gold #B08D57 (accents, hairlines, numerals) */
+    --accent: 33 35% 52%;
+    --accent-foreground: 0 0% 100%;
+    --gold: 33 35% 52%;
+
+    /* Walnut brown #5A4632 (deep sections, secondary) */
+    --walnut: 30 29% 27%;
+
+    /* Soft neutral support */
+    --secondary: 40 18% 93%;
+    --secondary-foreground: 0 0% 16%;
+
+    --muted: 40 16% 93%;
+    --muted-foreground: 30 8% 40%;
+
+    /* System */
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 45 27% 97%;
+
+    --border: 38 16% 86%;
+    --input: 38 16% 84%;
+    --ring: 33 35% 52%;
+
+    --radius: 0.125rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    text-rendering: optimizeLegibility;
+    width: 100%;
+    overflow-x: hidden;
+  
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+    font-weight: 400;
+    text-wrap: balance;
+    line-height: 1.08;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+
+  ::selection {
+    @apply bg-walnut text-background;
+  }
+}
+
+@layer components {
+  /* Letter-spaced uppercase label with a thin gold rule */
+  .overline {
+    @apply inline-flex items-center gap-3 font-sans text-[0.7rem] font-semibold uppercase tracking-luxe text-accent;
+  }
+
+  /* Thin gold hairline */
+  .rule-gold {
+    @apply h-px w-full bg-gold/40;
+  }
+}
+
+@layer utilities {
+  .measure {
+    max-width: 56ch;
+  }
+}

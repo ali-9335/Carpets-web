@@ -1,0 +1,298 @@
+{
+  "certifications": [
+    "GoodWeave Certified",
+    "ISO 9001:2015",
+    "Care & Fair Member",
+    "OEKO-TEX Standard 100",
+    "CEPC Registered Exporter"
+  ],
+  "collections": [
+    {
+      "id": "modern",
+      "name": "Modern",
+      "description": "Restrained palettes, abstract forms and quiet luxury — rugs designed for the contemporary home.",
+      "detail": "Wool & bamboo silk",
+      "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "id": "contemporary",
+      "name": "Contemporary",
+      "description": "Considered colour and texture that bridges classic and current — versatile, architectural pieces.",
+      "detail": "Hand-tufted",
+      "image": "https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "id": "traditional",
+      "name": "Traditional",
+      "description": "Time-honoured motifs and Persian-inspired patterns, hand-knotted with generational skill.",
+      "detail": "Hand-knotted",
+      "image": "https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "id": "hand-knotted",
+      "name": "Hand-Knotted",
+      "description": "Our finest craft — every knot tied by hand across months, for heirloom-grade rugs that last lifetimes.",
+      "detail": "Up to 400 knots / inch",
+      "image": "https://images.unsplash.com/photo-1604754742629-3e5728249d73?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "id": "hand-tufted",
+      "name": "Hand-Tufted",
+      "description": "Plush, dense pile in bold designs — efficient to produce at scale without compromising on feel.",
+      "detail": "Pure New Zealand wool",
+      "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "id": "custom",
+      "name": "Custom Rugs",
+      "description": "Bespoke design, dimension and colourway — developed with your studio from sketch to sample to floor.",
+      "detail": "Made to specification",
+      "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "id": "hospitality",
+      "name": "Luxury Hospitality",
+      "description": "Hard-wearing, fire-rated and made-to-measure carpets for hotels, suites, lobbies and yachts worldwide.",
+      "detail": "Contract grade",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=72"
+    }
+  ],
+  "craftSteps": [
+    {
+      "number": "01",
+      "title": "Design & Mapping",
+      "description": "Each rug begins as a hand-painted design, translated into a knot-by-knot map for our weavers to follow.",
+      "image": "https://images.unsplash.com/photo-1604754742629-3e5728249d73?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "number": "02",
+      "title": "Hand-Spun Yarns & Dyeing",
+      "description": "Wool and silk are hand-spun and dyed in small batches using colour-fast, low-impact dyes for depth and longevity.",
+      "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "number": "03",
+      "title": "Hand-Knotting",
+      "description": "On traditional looms, artisans tie thousands of knots per day — a single piece can take many months to complete.",
+      "image": "https://images.unsplash.com/photo-1531835551805-16d864c8d311?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "number": "04",
+      "title": "Washing & Finishing",
+      "description": "Each rug is hand-washed, stretched, clipped and finished by hand to bring out its lustre and final character.",
+      "image": "https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "number": "05",
+      "title": "Quality Inspection",
+      "description": "Every piece passes a multi-point inspection for knot density, dimensions, colour and finish before it ships.",
+      "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=72"
+    }
+  ],
+  "exportFacts": [
+    {
+      "label": "Countries Served",
+      "value": "40+",
+      "note": "Across 5 continents"
+    },
+    {
+      "label": "Export Experience",
+      "value": "45 yrs",
+      "note": "Since 1978"
+    },
+    {
+      "label": "Container Capacity",
+      "value": "40+ / yr",
+      "note": "FCL & LCL shipments"
+    },
+    {
+      "label": "Standard Lead Time",
+      "value": "8–12 wks",
+      "note": "Custom orders vary"
+    },
+    {
+      "label": "Minimum Order",
+      "value": "Flexible",
+      "note": "Project & trade friendly"
+    },
+    {
+      "label": "Worldwide Shipping",
+      "value": "Door to Door",
+      "note": "Full export documentation"
+    }
+  ],
+  "exportProcess": [
+    {
+      "number": "01",
+      "title": "Enquiry & Sampling",
+      "description": "Share your brief; we develop designs, strike-offs and physical samples for approval."
+    },
+    {
+      "number": "02",
+      "title": "Order Confirmation",
+      "description": "Specifications, quantities, pricing and timelines are agreed with a clear proforma invoice."
+    },
+    {
+      "number": "03",
+      "title": "Production & QC",
+      "description": "Your order is woven and inspected at every stage in our own facilities."
+    },
+    {
+      "number": "04",
+      "title": "Logistics & Delivery",
+      "description": "We handle packing, export documentation and worldwide door-to-door shipping."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you accept custom and bespoke rug orders?",
+      "answer": "Yes — bespoke work is at the heart of what we do. Share your design, dimensions, colourway and quantity and our studio will develop CADs and physical samples for your approval before production begins."
+    },
+    {
+      "question": "What is your minimum order quantity (MOQ)?",
+      "answer": "Our MOQ is flexible and project-led. We work with single statement commissions for designers as well as large contract orders for hospitality groups and retailers. Message us with your requirement for specifics."
+    },
+    {
+      "question": "What are your typical lead times?",
+      "answer": "Standard collection pieces ship in roughly 8–12 weeks. Large or intricate hand-knotted custom orders take longer — we'll confirm an exact timeline with your proforma invoice."
+    },
+    {
+      "question": "Which countries do you export to, and how do you ship?",
+      "answer": "We export to 40+ countries across five continents. We manage full export documentation and door-to-door logistics via FCL and LCL sea freight, with air freight available for samples and urgent orders."
+    },
+    {
+      "question": "Are your rugs ethically made and certified?",
+      "answer": "Absolutely. We are GoodWeave-certified and a Care & Fair member, ensuring child-labour-free production, fair wages and safe working conditions. Our materials meet OEKO-TEX and ISO quality standards."
+    },
+    {
+      "question": "Can we request samples before placing an order?",
+      "answer": "Yes. We provide colour strike-offs and physical samples so you can assess quality, pile and colour first-hand. Request our catalogue and samples on WhatsApp to get started."
+    }
+  ],
+  "materials": [
+    {
+      "name": "Highland Wool",
+      "note": "Resilient, naturally lustrous, beautifully dyeable"
+    },
+    {
+      "name": "Mulberry Silk",
+      "note": "Liquid sheen and fine detail for the most precious pieces"
+    },
+    {
+      "name": "Bamboo Silk",
+      "note": "A soft, sustainable silken alternative with a gentle glow"
+    },
+    {
+      "name": "Organic Cotton",
+      "note": "A strong, stable foundation warp for hand-knotted rugs"
+    }
+  ],
+  "projects": [
+    {
+      "name": "The Cedar Suite",
+      "type": "Boutique Hotel",
+      "location": "Geneva, Switzerland",
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "name": "Private Residence",
+      "type": "Villa Project",
+      "location": "Dubai, UAE",
+      "image": "https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "name": "Atelier Showroom",
+      "type": "Luxury Retail",
+      "location": "Milan, Italy",
+      "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=72"
+    },
+    {
+      "name": "The Grand Lobby",
+      "type": "5-Star Hotel",
+      "location": "Singapore",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=72"
+    }
+  ],
+  "reasons": [
+    {
+      "icon": "Hand",
+      "title": "Truly Handmade",
+      "description": "Every rug is hand-knotted or hand-tufted by master artisans — no machines, no shortcuts, no compromise."
+    },
+    {
+      "icon": "PencilRuler",
+      "title": "Bespoke Capability",
+      "description": "Custom designs, sizes and colourways developed in-house with full sampling for your projects."
+    },
+    {
+      "icon": "ShieldCheck",
+      "title": "Certified & Ethical",
+      "description": "GoodWeave-certified, child-labour free production with international quality and sustainability standards."
+    },
+    {
+      "icon": "Ship",
+      "title": "Seamless Export",
+      "description": "Four decades of export experience to 40+ countries — reliable lead times, documentation and logistics."
+    }
+  ],
+  "stats": [
+    {
+      "value": "45+",
+      "label": "Years of craft"
+    },
+    {
+      "value": "40+",
+      "label": "Countries served"
+    },
+    {
+      "value": "1,200+",
+      "label": "Master artisans"
+    },
+    {
+      "value": "60,000+",
+      "label": "Rugs woven yearly"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Claudia Brandt",
+      "role": "Interior Architect · Germany",
+      "quote": "Kaaru has been our hand-knotted partner for over a decade. The craftsmanship, the colour accuracy on custom orders and the reliability of their export team are simply unmatched.",
+      "avatar": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=200&q=72"
+    },
+    {
+      "name": "James Whitfield",
+      "role": "Procurement, Hotel Group · UK",
+      "quote": "We fitted four properties with their hospitality collection. Made-to-measure, fire-rated, delivered on schedule across borders. A genuinely world-class supplier.",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=72"
+    },
+    {
+      "name": "Sofia Marchetti",
+      "role": "Luxury Retailer · Italy",
+      "quote": "Our clients ask for pieces that feel like art. Kaaru's silk hand-knotted rugs sell themselves — the depth and finish are extraordinary.",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=72"
+    }
+  ],
+  "values": [
+    {
+      "icon": "Landmark",
+      "title": "Heritage",
+      "text": "A family house rooted in Bhadohi, India's historic carpet belt — carrying forward an unbroken weaving tradition."
+    },
+    {
+      "icon": "Users",
+      "title": "Artisans First",
+      "text": "Fair wages, safe looms and skill development for over 1,200 weavers and their families across our cluster."
+    },
+    {
+      "icon": "Leaf",
+      "title": "Sustainability",
+      "text": "Natural fibres, low-impact dyes and water recycling — beauty made with respect for people and planet."
+    },
+    {
+      "icon": "Globe",
+      "title": "Global Vision",
+      "text": "Trusted by architects, hoteliers and retailers across 40+ countries to deliver to international standards."
+    }
+  ]
+}
